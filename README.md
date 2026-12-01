@@ -1,17 +1,7 @@
-## Anggota Kelompok
+## Pembagian Tugas Kelompok
 
-- **Nama:** Aldio Raffi Firmanzah
-- **NIM:** 263140707111055
-- **Username GitHub:** aldioraff-cyber
-- **Kontribusi:** Pembuatan repository Public, pembagian tugas di README, proposal dan analisis awal (Bagian A)
-
-- **Nama:** Muhammad Akmal Dwi Rahit Wahyu
-- **NIM:**263140707111073
-- **Username GitHub:** wahyusatriyo2111
-- **Kontribusi:**Flowchart (Bagian B), desain struktur data & fungsi, fondasi materi UTS (Ekspresi & Operator, Seleksi Kondisi, Tipe Data & Variabel, Komentar), dan kerangka menu (Loop)
--
-
-- **Nama:** Fatih Iyad Ibrahim
-- **NIM:** 263140707111068
-- **Username GitHub:** fatihiyadibrahim87
-- **Kontribusi:** Implementasi fitur Create dan validasi input dasar
+| No | Nama Anggota | NIM | Username GitHub | Tugas dan Tanggung Jawab | Repository |
+|---|---|---|---|---|---|
+| 1 | Aldio Raffi Firmanzah | [NIM Aldio] | @aldioraff-cyber | Setup repository GitHub, menyusun proposal proyek, membuat analisis awal, menyusun README.md, dan daftar fitur aplikasi. | [PROJECT-UAS-KELOMPOK-6](https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6) |
+| 2 | Muhammad Akmal Dwi Rahit Wahyu | 263140707111073 | @wahyusatriyo2111 | Membuat flowchart, merancang struktur data dan fungsi, menerapkan tipe data, variabel, ekspresi dan operator, seleksi kondisi, serta kerangka menu menggunakan perulangan. | [PROJECT-UAS-KELOMPOK-6](https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6) |
+| 3 | Fatih Iyad Ibrahim | 263140707111068 | @fatihiyadibrahim87 | Membuat fitur CREATE untuk menambahkan data barang, membuat validasi input, serta menguji proses penambahan data barang. | [PROJECT-UAS-KELOMPOK-6](https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6) |
