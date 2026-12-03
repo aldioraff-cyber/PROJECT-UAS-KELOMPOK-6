@@ -1,7 +1,8 @@
+
 {
   "compilerOptions": {
     "target": "ESNext",
-   "module": "Node16",
+    "module": "Node16",
     "rootDir": "./src",
     "outDir": "./dist",
     "types": ["node"],
