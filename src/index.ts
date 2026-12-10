@@ -257,6 +257,58 @@ async function hapusBarang(): Promise<void> {
     inventaris.splice(index, 1);
 
     console.log("\nData barang berhasil dihapus!");
+}// Fungsi SEARCH: mencari barang berdasarkan kode, nama, dan kategori
+async function cariBarang(): Promise<void> {
+    console.log("\n=== CARI BARANG ===");
+
+    // Memeriksa apakah data barang tersedia
+    if (inventaris.length === 0) {
+        console.log("Belum ada data barang.");
+        return;
+    }
+
+    // Meminta kata kunci pencarian
+    const kataKunci = (await tanya("Masukkan kode atau nama barang: ")).toLowerCase();
+
+    if (kataKunci === "") {
+        console.log("Kata kunci tidak boleh kosong.");
+        return;
+    }
+
+    // Meminta kategori sebagai filter tambahan
+    const filterKategori = (await tanya("Masukkan kategori (atau ketik semua): ")).toLowerCase();
+
+    // Mencari barang berdasarkan kode, nama, dan kategori
+    const hasilPencarian = inventaris.filter((barang) => {
+        const cocokKataKunci =
+            barang.kode.toLowerCase().includes(kataKunci) ||
+            barang.nama.toLowerCase().includes(kataKunci);
+
+        const cocokKategori =
+            filterKategori === "semua" ||
+            barang.kategori.toLowerCase().includes(filterKategori);
+
+        return cocokKataKunci && cocokKategori;
+    });
+
+    // Menampilkan jumlah hasil pencarian
+    console.log(`\nJumlah barang ditemukan: ${hasilPencarian.length}`);
+
+    if (hasilPencarian.length === 0) {
+        console.log("Barang tidak ditemukan.");
+        return;
+    }
+
+    // Menampilkan hasil pencarian
+    hasilPencarian.forEach((barang, index) => {
+        console.log(`\nBarang ke-${index + 1}`);
+        console.log(`Kode     : ${barang.kode}`);
+        console.log(`Nama     : ${barang.nama}`);
+        console.log(`Kategori : ${barang.kategori}`);
+        console.log(`Stok     : ${barang.stok}`);
+        console.log(`Harga    : Rp${barang.harga.toLocaleString("id-ID")}`);
+        console.log("--------------------------------");
+    });
 }
 // Fungsi menu utama
 async function menuUtama(): Promise<void> {
@@ -271,9 +323,10 @@ async function menuUtama(): Promise<void> {
         console.log("3. Detail Barang Berdasarkan Kode");
         console.log("4. Update Barang");
         console.log("5. Hapus Barang");
-        console.log("6. Keluar");
+        console.log("6. Cari Barang");
+        console.log("7. Keluar");
 
-        const pilihan = await tanya("Pilih menu (1-6): ");
+        const pilihan = await tanya("Pilih menu (1-7): ");
 
         switch (pilihan) {
             case "1":
@@ -296,11 +349,14 @@ async function menuUtama(): Promise<void> {
                 await hapusBarang();
                 break;
 
-            case "6":
-                console.log("Program selesai. Terima kasih.");
-                berjalan = false;
-                break;
+           case "6":
+    await cariBarang();
+    break;
 
+case "7":
+    console.log("Program selesai. Terima kasih.");
+    berjalan = false;
+    break;
             default:
                 console.log("Error: Pilihan menu tidak valid.");
         }
