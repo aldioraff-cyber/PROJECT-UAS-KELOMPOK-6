@@ -21,6 +21,14 @@ Aplikasi berbasis **Console TypeScript** untuk membantu pemilik toko atau pegawa
 | 2 | Muhammad Akmal Dwi Rahit Wahyu | 263140707111073 | [wahyusatriyo2111](https://github.com/wahyusatriyo2111) |
 | 3 | Fatih Iyad Ibrahim | 263140707111068 | [fatihiyadibrahim87](https://github.com/fatihiyadibrahim87) |
 
+## 🤝 Pembagian Tugas dan Kontribusi
+
+| Anggota | Kontribusi |
+|:---|:---|
+| **Aldio Raffi Firmanzah** | Setup repository, proposal dan analisis awal, struktur proyek, pengembangan Create, Read, Search, integrasi program. |
+| **Muhammad Akmal Dwi Rahit Wahyu** | Pembuatan flowchart awal program serta implementasi fitur Update dan Delete. |
+| **Fatih Iyad Ibrahim** | Pengerjaan bagian Create, validasi input. |
+
 ## ⚙️ Fitur Aplikasi
 
 | Fitur | Keterangan |
@@ -36,14 +44,14 @@ Aplikasi berbasis **Console TypeScript** untuk membantu pemilik toko atau pegawa
 
 ## 🛠️ Teknologi dan Materi
 
-- **Bahasa:** TypeScript
-- **Runtime:** Node.js
-- **Input Terminal:** Readline
-- **Materi:** Tipe data, operator, percabangan, perulangan, array, object, dan fungsi.
+- Bahasa pemrograman: TypeScript.
+- Runtime: Node.js.
+- Input terminal: Readline.
+- Materi: tipe data, operator, percabangan, perulangan, array, object, dan fungsi.
 
 ## 🚀 Cara Menjalankan
 
-Pastikan Node.js sudah terpasang, kemudian jalankan perintah berikut:
+Pastikan Node.js sudah terpasang.
 
 ```bash
 git clone https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6.git
