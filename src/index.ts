@@ -27,7 +27,50 @@ function tanya(pertanyaan: string): Promise<string> {
         });
     });
 }
+// Menentukan status stok barang
+function statusStok(barang: Barang): string {
+    if (barang.stok >= 0) {
+        if (barang.stok > 0) {
+            if (barang.stok <= 5) {
+                return "Stok menipis";
+            }
+            return "Tersedia";
+        }
+        return "Stok habis";
+    }
+    return "Stok tidak valid";
+}
+// Fungsi menghitung total nilai seluruh stok
+function hitungTotalNilaiStok(): number {
+    let totalNilai = 0;
 
+    for (let i = 0; i < inventaris.length; i++) {
+        const barang = inventaris[i];
+        totalNilai += barang.stok * barang.harga;
+    }
+
+    return totalNilai;
+}
+// Menghitung persentase barang yang memiliki stok
+function hitungPersentaseStokTersedia(): number {
+    let jumlahTersedia = inventaris.length;
+
+    for (const barang of inventaris) {
+        if (barang.stok === 0) {
+            jumlahTersedia -= 1;
+        }
+    }
+
+    if (inventaris.length === 0) {
+        return 0;
+    }
+
+    let persentase = jumlahTersedia;
+    persentase *= 100;
+    persentase /= inventaris.length;
+
+    return persentase;
+}
 // Fungsi CREATE: menambahkan barang
 async function tambahBarang(): Promise<void> {
     console.log("\n=== TAMBAH DATA BARANG ===");
@@ -106,26 +149,30 @@ async function tambahBarang(): Promise<void> {
 function tampilkanBarang(): void {
     console.log("\n=== DATA INVENTARIS BARANG ===");
 
-    // Memeriksa apakah data barang kosong
     if (inventaris.length === 0) {
         console.log("Belum ada data barang.");
         return;
     }
 
-    // Menampilkan seluruh data menggunakan forEach
     inventaris.forEach((barang, index) => {
         console.log(`\nBarang ke-${index + 1}`);
         console.log(`Kode     : ${barang.kode}`);
         console.log(`Nama     : ${barang.nama}`);
         console.log(`Kategori : ${barang.kategori}`);
         console.log(`Stok     : ${barang.stok}`);
-        console.log(
-            `Harga    : Rp${barang.harga.toLocaleString("id-ID")}`
-        );
+        console.log(`Harga    : Rp${barang.harga.toLocaleString("id-ID")}`);
+        console.log(`Status   : ${statusStok(barang)}`);
+
+        const lusin = Math.floor(barang.stok / 12);
+        const sisa = barang.stok % 12;
+
+        console.log(`Jumlah   : ${lusin} lusin ${sisa} unit`);
         console.log("--------------------------------");
     });
-}
 
+    console.log(`Total nilai seluruh stok: Rp${hitungTotalNilaiStok().toLocaleString("id-ID")}`);
+    console.log(`Persentase stok tersedia: ${hitungPersentaseStokTersedia().toFixed(1)}%`);
+}
 // Fungsi READ: menampilkan detail barang berdasarkan kode
 async function detailBarang(): Promise<void> {
     console.log("\n=== DETAIL BARANG ===");
@@ -209,11 +256,14 @@ async function ubahBarang(): Promise<void> {
         }
     }
 
+       const perubahanStok = stokBaru - barang.stok;
+
     barang.nama = namaBaru || barang.nama;
     barang.kategori = kategoriBaru || barang.kategori;
     barang.stok = stokBaru;
     barang.harga = hargaBaru;
 
+    console.log(`Perubahan stok: ${perubahanStok}`);
     console.log("\nData barang berhasil diperbarui!");
 }
 // Fungsi DELETE: menghapus data barang
