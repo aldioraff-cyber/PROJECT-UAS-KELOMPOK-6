@@ -42,6 +42,17 @@ Aplikasi berbasis **Console TypeScript** untuk membantu pemilik toko atau pegawa
 | Informasi Stok | Menampilkan status stok tersedia, menipis, dan habis. |
 | Ringkasan | Menghitung nilai seluruh stok dan persentase barang yang masih memiliki stok. |
 
+## 📊 Dataset Awal
+
+Program menyediakan tiga data barang awal untuk pengujian:
+
+| Kode | Nama Barang | Kategori | Stok | Harga |
+|:---:|:---|:---:|---:|---:|
+| B001 | Pensil | ATK | 20 | Rp2.000 |
+| B002 | Buku | ATK | 3 | Rp5.000 |
+| B003 | Penghapus | ATK | 0 | Rp1.500 |
+
+Dataset digunakan sebagai data awal untuk menguji fitur inventaris dan perhitungan stok.
 ## 🛠️ Teknologi dan Materi
 
 - Bahasa pemrograman: TypeScript.
@@ -66,7 +77,7 @@ Dokumentasi proyek meliputi proposal, flowchart awal dan final, laporan UAS, ser
 
 ## ⚠️ Catatan
 
-Data barang disimpan sementara dalam array. Data akan kembali kosong ketika program dihentikan karena aplikasi belum menggunakan database permanen.
+Program memuat tiga dataset awal setiap kali dijalankan. Perubahan data selama program berlangsung tidak disimpan secara permanen karena aplikasi belum menggunakan database.
 
 ---
 
