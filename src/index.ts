@@ -10,9 +10,12 @@ interface Barang {
     harga: number;
 }
 
-// Tempat penyimpanan data sementara
-const inventaris: Barang[] = [];
-
+// Tempat penyimpanan data sementara (Dataset awal)
+const inventaris: Barang[] = [
+    { kode: "B001", nama: "Pensil", kategori: "ATK", stok: 20, harga: 2000 },
+    { kode: "B002", nama: "Buku", kategori: "ATK", stok: 3, harga: 5000 },
+    { kode: "B003", nama: "Penghapus", kategori: "ATK", stok: 0, harga: 1500 }
+];
 // Membuat koneksi input dan output terminal
 const rl = readline.createInterface({   
     input: process.stdin,
