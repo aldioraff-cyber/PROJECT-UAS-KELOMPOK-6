@@ -1,45 +1,73 @@
-## Pembagian Tugas Kelompok
+# 📦 APLIKASI MANAJEMEN STOK DAN INVENTARIS BARANG TOKO
 
-| No | Nama Anggota | NIM | Username GitHub | Tugas dan Tanggung Jawab | Repository |
-|---|---|---|---|---|---|
-| 1 | Aldio Raffi Firmanzah |263140707111055 | @aldioraff-cyber | Setup repository GitHub, menyusun proposal proyek, membuat analisis awal, menyusun README.md, dan daftar fitur aplikasi. | [PROJECT-UAS-KELOMPOK-6](https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6) |
-| 2 | Muhammad Akmal Dwi Rahit Wahyu | 263140707111073 | @wahyusatriyo2111 | Membuat flowchart, merancang struktur data dan fungsi, menerapkan tipe data, variabel, ekspresi dan operator, seleksi kondisi, serta kerangka menu menggunakan perulangan. | [PROJECT-UAS-KELOMPOK-6](https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6) |
-| 3 | Fatih Iyad Ibrahim | 263140707111068 | @fatihiyadibrahim87 | Membuat fitur CREATE untuk menambahkan data barang, membuat validasi input, serta menguji proses penambahan data barang. | [PROJECT-UAS-KELOMPOK-6](https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6) |
+Aplikasi berbasis **Console TypeScript** untuk membantu pemilik toko atau pegawai dalam mengelola data inventaris barang, mulai dari penambahan hingga pencarian barang.
 
-## Daftar Fitur Aplikasi
+## 📌 Informasi Proyek
 
-Aplikasi Manajemen Stok dan Inventaris Barang Toko merupakan aplikasi berbasis console yang dibuat menggunakan TypeScript. Aplikasi ini digunakan untuk membantu pengguna mengelola data barang toko melalui menu sederhana.
+| Keterangan | Detail |
+|:---|:---|
+| Mata Kuliah | Pemrograman Dasar |
+| Kelas / Kelompok | T1G / 6 |
+| Program Studi | Teknologi Informasi |
+| Fakultas | Vokasi |
+| Universitas | Brawijaya |
+| Bahasa Pemrograman | TypeScript |
 
-### Fitur Utama
+## 👥 Anggota Kelompok
 
-1. **Menu Utama**  
-   Menampilkan pilihan menu aplikasi dan terus berulang sampai pengguna memilih menu keluar.
+| No. | Nama | NIM | GitHub |
+|:---:|:---|:---:|:---|
+| 1 | Aldio Raffi Firmanzah | 263140707111055 | [aldioraff-cyber](https://github.com/aldioraff-cyber) |
+| 2 | Muhammad Akmal Dwi Rahit Wahyu | 263140707111073 | [wahyusatriyo2111](https://github.com/wahyusatriyo2111) |
+| 3 | Fatih Iyad Ibrahim | 263140707111068 | [fatihiyadibrahim87](https://github.com/fatihiyadibrahim87) |
 
-2. **Create (Tambah Barang)**  
-   Menambahkan data barang baru yang terdiri dari ID barang, nama barang, kategori, harga, dan jumlah stok.
+## 🤝 Pembagian Tugas dan Kontribusi
 
-3. **Read (Lihat Barang)**  
-   Menampilkan seluruh data barang serta melihat detail barang berdasarkan ID.
+| Anggota | Kontribusi |
+|:---|:---|
+| **Aldio Raffi Firmanzah** | Setup repository, proposal dan analisis awal, struktur proyek, pengembangan Create, Read, Search, integrasi program. |
+| **Muhammad Akmal Dwi Rahit Wahyu** | Pembuatan flowchart awal program serta implementasi fitur Update dan Delete. |
+| **Fatih Iyad Ibrahim** | Pengerjaan bagian Create, validasi input. |
 
-4. **Update (Ubah Barang)**  
-   Mengubah informasi barang berdasarkan ID, seperti nama barang, kategori, harga, dan jumlah stok.
+## ⚙️ Fitur Aplikasi
 
-5. **Delete (Hapus Barang)**  
-   Menghapus data barang berdasarkan ID dengan konfirmasi sebelum penghapusan dilakukan.
+| Fitur | Keterangan |
+|:---|:---|
+| Create | Menambahkan data barang. |
+| Read | Menampilkan seluruh data dan detail barang. |
+| Update | Mengubah informasi barang. |
+| Delete | Menghapus barang dengan konfirmasi. |
+| Search | Mencari barang berdasarkan kode atau nama dan kategori. |
+| Validasi | Memeriksa kelengkapan dan kebenaran input. |
+| Informasi Stok | Menampilkan status stok tersedia, menipis, dan habis. |
+| Ringkasan | Menghitung nilai seluruh stok dan persentase barang yang masih memiliki stok. |
 
-6. **Search (Cari Barang)**  
-   Mencari barang berdasarkan ID atau nama barang, serta menyediakan filter berdasarkan kategori. Pencarian tidak membedakan huruf besar dan kecil.
+## 🛠️ Teknologi dan Materi
 
-7. **Validasi Input**  
-   Memeriksa data yang dimasukkan pengguna untuk menghindari kesalahan input, seperti ID duplikat, data kosong, serta harga dan stok yang tidak valid.
+- Bahasa pemrograman: TypeScript.
+- Runtime: Node.js.
+- Input terminal: Readline.
+- Materi: tipe data, operator, percabangan, perulangan, array, object, dan fungsi.
 
-### Penyimpanan Data
+## 🚀 Cara Menjalankan
 
-Data barang disimpan sementara menggunakan struktur data di dalam program selama aplikasi berjalan. Data akan kembali kosong ketika program dihentikan.
+Pastikan Node.js sudah terpasang.
 
-### Batasan Aplikasi
+```bash
+git clone https://github.com/aldioraff-cyber/PROJECT-UAS-KELOMPOK-6.git
+cd PROJECT-UAS-KELOMPOK-6
+npm install
+npx ts-node src/index.ts
+```
 
-- Tidak menggunakan sistem login atau pembagian hak akses pengguna.
-- Tidak menyediakan pencatatan transaksi penjualan.
-- Tidak menyediakan fitur stok masuk dan stok keluar secara terpisah.
-- Tidak menggunakan database permanen.
+## 📁 Dokumentasi
+
+Dokumentasi proyek meliputi proposal, flowchart awal dan final, laporan UAS, serta bukti pengujian program.
+
+## ⚠️ Catatan
+
+Data barang disimpan sementara dalam array. Data akan kembali kosong ketika program dihentikan karena aplikasi belum menggunakan database permanen.
+
+---
+
+**Universitas Brawijaya | Fakultas Vokasi | Teknologi Informasi | 2026**
